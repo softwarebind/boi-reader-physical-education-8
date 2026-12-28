@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "physical-education-8",
+  "repo": "softwarebind/boi-reader-physical-education-8",
+  "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+  "subtitle": "অষ্টম শ্রেণি",
+  "classLevels": [
+    8
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 68,
+  "totalPages": 68,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T07:59:48.927Z"
+}
